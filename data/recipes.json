@@ -1,0 +1,76 @@
+[
+  {
+    "id":"chickpea-courgette-curry",
+    "title":"Chickpea & Courgette Curry",
+    "description":"A quick pantry curry with warming spices.",
+    "cuisine":"indian",
+    "difficulty":"easy",
+    "timeMinutes":30,
+    "spice":3,
+    "equipment":["hob","pan"],
+    "dietary":["vegan","vegetarian"],
+    "allergens":[],
+    "ingredients":[
+      {"name":"chickpeas","quantity":{"value":1,"unit":"tin"}},
+      {"name":"tin tomatoes","quantity":{"value":1,"unit":"tin"}},
+      {"name":"courgette","quantity":{"value":250,"unit":"g"}},
+      {"name":"garlic","quantity":{"value":2,"unit":"clove"}},
+      {"name":"coriander","quantity":{"value":10,"unit":"g"}}
+    ],
+    "methodTemplate":"curry-base",
+    "steps":[
+      "Add courgette and cook for 5 minutes.",
+      "Add chickpeas and tin tomatoes then simmer for 15 minutes.",
+      "Finish with coriander and serve."
+    ],
+    "oven":{"c":null,"fan":null,"gas":null}
+  },
+  {
+    "id":"mushroom-traybake",
+    "title":"Mushroom & Aubergine Traybake",
+    "description":"Roasted vegetables with herbs and garlic.",
+    "cuisine":"mediterranean",
+    "difficulty":"easy",
+    "timeMinutes":40,
+    "spice":1,
+    "equipment":["oven","tray"],
+    "dietary":["vegan","vegetarian"],
+    "allergens":[],
+    "ingredients":[
+      {"name":"mushroom","quantity":{"value":250,"unit":"pack"}},
+      {"name":"aubergine","quantity":{"value":300,"unit":"g"}},
+      {"name":"spring onion","quantity":{"value":80,"unit":"g"}},
+      {"name":"garlic","quantity":{"value":3,"unit":"clove"}}
+    ],
+    "methodTemplate":"traybake",
+    "steps":[
+      "Roast all vegetables for 30 minutes, turning once.",
+      "Grill for 3 minutes for extra colour if desired."
+    ],
+    "oven":{"c":200,"fan":180,"gas":6}
+  },
+  {
+    "id":"spring-onion-frittata",
+    "title":"Spring Onion Frittata",
+    "description":"Simple protein-rich frittata for any meal.",
+    "cuisine":"british",
+    "difficulty":"medium",
+    "timeMinutes":20,
+    "spice":1,
+    "equipment":["hob","oven","pan"],
+    "dietary":["vegetarian","gluten-free"],
+    "allergens":["egg"],
+    "ingredients":[
+      {"name":"egg","quantity":{"value":4,"unit":"egg"}},
+      {"name":"spring onion","quantity":{"value":100,"unit":"g"}},
+      {"name":"mushroom","quantity":{"value":150,"unit":"g"}}
+    ],
+    "methodTemplate":"stir-fry",
+    "steps":[
+      "Whisk eggs with a pinch of salt.",
+      "Cook mushrooms and spring onion for 5 minutes.",
+      "Pour in egg mixture and cook gently, then grill for 4 minutes to set."
+    ],
+    "oven":{"c":190,"fan":170,"gas":5}
+  }
+]

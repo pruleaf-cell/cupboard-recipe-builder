@@ -1,0 +1,10 @@
+[
+  {"id":"spring onion","synonyms":["scallion","scallions","green onion"],"tags":["vegan","vegetarian"],"cuisine":["asian","british"],"substitutes":["onion"]},
+  {"id":"courgette","synonyms":["zucchini"],"tags":["vegan","vegetarian"],"cuisine":["mediterranean"],"substitutes":["aubergine"]},
+  {"id":"aubergine","synonyms":["eggplant"],"tags":["vegan","vegetarian"],"cuisine":["mediterranean","middle eastern"],"substitutes":["courgette"]},
+  {"id":"coriander","synonyms":["cilantro"],"tags":["vegan","vegetarian"],"cuisine":["indian","mexican"],"substitutes":["parsley"]},
+  {"id":"chickpeas","synonyms":["garbanzo beans"],"tags":["vegan","vegetarian","gluten-free"],"cuisine":["middle eastern","indian"],"substitutes":["butter beans"]},
+  {"id":"tin tomatoes","synonyms":["canned tomatoes","tinned tomatoes"],"tags":["vegan","vegetarian","gluten-free"],"cuisine":["italian","indian"],"substitutes":["passata"]},
+  {"id":"mushroom","synonyms":["mushrooms"],"tags":["vegan","vegetarian"],"cuisine":["british","asian"],"substitutes":["courgette"]},
+  {"id":"egg","synonyms":["eggs"],"tags":["vegetarian","gluten-free"],"cuisine":["british"],"substitutes":["tofu"]}
+]
