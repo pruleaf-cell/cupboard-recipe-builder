@@ -1,0 +1,5 @@
+[
+  {"id":"curry-base","name":"Quick Curry Base","steps":["Heat 1 tbsp oil in a pan over a medium hob heat.","Cook onion and garlic for 5 minutes until soft.","Add spices, then stir in tomatoes and simmer for 15 minutes."]},
+  {"id":"stir-fry","name":"Fast Stir-fry","steps":["Heat a wok on a high hob heat with 1 tbsp oil.","Cook aromatics for 30 seconds.","Add vegetables and sauce, stir-fry for 6-8 minutes."]},
+  {"id":"traybake","name":"Oven Traybake","steps":["Preheat oven to 200°C (180°C fan) / Gas 6.","Toss ingredients on a tray with oil and seasoning.","Roast for 25-35 minutes until golden."]}
+]
